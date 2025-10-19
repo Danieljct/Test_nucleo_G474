@@ -3,6 +3,12 @@
 	<item key="hasShownOverlayPopupBefore" value="true"/>
 	<item key="replaceBarOpen" value="false"/>
 	<list key="searchhistory">
+		<item value="fft_"/>
+		<item value="fft_fast_init"/>
+		<item value="arm_rfft_fast_init"/>
+		<item value="arm_rfft_fast_"/>
+		<item value="arm_rfft_fast_init_"/>
+		<item value="arm_rfft_fast_init_f"/>
 		<item value="log"/>
 		<item value="PUTCHAR_PROTOTYPE"/>
 		<item value="com"/>

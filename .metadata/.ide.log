@@ -1,0 +1,868 @@
+2025-10-19 01:00:10,024 [INFO] MainUpdater:2872 - connection check result : 10
+2025-10-19 01:00:10,047 [INFO] MainUpdater:2872 - connection check result : 10
+2025-10-19 01:00:10,086 [ERROR] IocParser:95 - Exception caught: null
+2025-10-19 01:00:10,201 [INFO] MicroXplorer:468 - Change Database Path : 
+2025-10-19 01:00:10,201 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.140
+2025-10-19 01:00:10,317 [ERROR] ProjectManagerView:394 - 
+java.lang.NullPointerException: Cannot invoke "javax.swing.JTextField.getText()" because the return value of "java.util.List.get(int)" is null
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab$9.caretUpdate(ProjectChoiceTab.java:2678) ~[filemanager.jar:?]
+	at javax.swing.text.JTextComponent.fireCaretUpdate(JTextComponent.java:408) ~[?:?]
+	at javax.swing.text.JTextComponent$MutableCaretEvent.fire(JTextComponent.java:4484) ~[?:?]
+	at javax.swing.text.JTextComponent$MutableCaretEvent.stateChanged(JTextComponent.java:4506) ~[?:?]
+	at javax.swing.text.DefaultCaret.fireStateChanged(DefaultCaret.java:857) ~[?:?]
+	at javax.swing.text.DefaultCaret.changeCaretPosition(DefaultCaret.java:1343) ~[?:?]
+	at javax.swing.text.DefaultCaret.handleSetDot(DefaultCaret.java:1242) ~[?:?]
+	at javax.swing.text.DefaultCaret.setDot(DefaultCaret.java:1223) ~[?:?]
+	at javax.swing.text.DefaultCaret$Handler.insertUpdate(DefaultCaret.java:1819) ~[?:?]
+	at javax.swing.text.AbstractDocument.fireInsertUpdate(AbstractDocument.java:227) ~[?:?]
+	at javax.swing.text.AbstractDocument.handleInsertString(AbstractDocument.java:781) ~[?:?]
+	at javax.swing.text.AbstractDocument.insertString(AbstractDocument.java:740) ~[?:?]
+	at javax.swing.text.PlainDocument.insertString(PlainDocument.java:131) ~[?:?]
+	at javax.swing.text.AbstractDocument.replace(AbstractDocument.java:699) ~[?:?]
+	at javax.swing.text.JTextComponent.setText(JTextComponent.java:1725) ~[?:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.createHeapStackFields(ProjectChoiceTab.java:979) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.buildLinkSettingsPanel(ProjectChoiceTab.java:3766) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.defineWindowsFields(ProjectChoiceTab.java:1962) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.updateSettings(ProjectChoiceTab.java:555) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectSettingsPanel.UpdateDialog(ProjectSettingsPanel.java:245) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.ProjectManagerView.propertyChange(ProjectManagerView.java:391) ~[filemanager.jar:?]
+	at java.beans.PropertyChangeSupport.fire(PropertyChangeSupport.java:343) ~[?:?]
+	at java.beans.PropertyChangeSupport.firePropertyChange(PropertyChangeSupport.java:335) ~[?:?]
+	at java.beans.PropertyChangeSupport.firePropertyChange(PropertyChangeSupport.java:268) ~[?:?]
+	at com.st.microxplorer.util.MXPropertyChangeSupport.firePropertyChange(MXPropertyChangeSupport.java:54) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.mxsystem.MxSystem.closeConfig(MxSystem.java:899) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.maingui.MainPanel.closeConfig(MainPanel.java:789) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.OpenFileManager.loadConfigurationFile(OpenFileManager.java:287) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.MainFileManager.userLoadConfig(MainFileManager.java:341) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.MainFileManager.userLoadConfig(MainFileManager.java:319) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.FileManagerView.getSpecificTask(FileManagerView.java:246) ~[filemanager.jar:?]
+	at com.st.stm32cube.common.mx.editor.CubeMxEditor.getMxTabbedPaneInstance(CubeMxEditor.java:1198) ~[com.st.stm32cube.common.mx_6.14.0.202502271554/:?]
+	at com.st.stm32cube.common.mx.editor.CubeMxEditor$12$1.createSwingComponent(CubeMxEditor.java:1068) ~[com.st.stm32cube.common.mx_6.14.0.202502271554/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.EmbeddedSwingComposite.doComponentCreation(EmbeddedSwingComposite.java:492) ~[com.st.stm32cube.common.mx.oss_6.14.0.202502271554/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.EmbeddedSwingComposite$4.run(EmbeddedSwingComposite.java:291) ~[com.st.stm32cube.common.mx.oss_6.14.0.202502271554/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.AwtEnvironment$2.run(AwtEnvironment.java:166) ~[com.st.stm32cube.common.mx.oss_6.14.0.202502271554/:?]
+	at java.awt.event.InvocationEvent.dispatch(InvocationEvent.java:318) ~[?:?]
+	at java.awt.EventQueue.dispatchEventImpl(EventQueue.java:773) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:400) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) ~[?:?]
+	at java.awt.EventQueue.dispatchEvent(EventQueue.java:742) ~[?:?]
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) ~[?:?]
+	at java.awt.EventDispatchThread.run(EventDispatchThread.java:90) ~[?:?]
+2025-10-19 01:00:10,340 [WARN] ThirdParty:871 - waiting for thirdparty lock release [close project]
+2025-10-19 01:00:10,340 [INFO] ThirdParty:873 - entering critical section [close project]
+2025-10-19 01:00:10,351 [INFO] ThirdParty:883 - exiting critical section [close project]
+2025-10-19 01:00:10,355 [INFO] PinOutPanel:1589 - setPackage(No Configuration,No Configuration)
+2025-10-19 01:00:10,378 [INFO] UtilMem:75 - Begin LoadConfig() Used Memory: 988282880 Bytes (1073741824)
+2025-10-19 01:00:10,379 [INFO] MicroXplorer:468 - Change Database Path : 
+2025-10-19 01:00:10,379 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.140
+2025-10-19 01:00:10,379 [INFO] OpenFileManager:354 - Change cursor
+2025-10-19 01:00:10,811 [INFO] RulesReader:64 - Compatibility file has been processed (301 Rules)
+2025-10-19 01:00:10,842 [INFO] Mcu:2011 - Initializing MCU STM32G474R(B-C-E)Tx STM32G474RETx STM32G474RET6
+2025-10-19 01:00:20,160 [INFO] Context:756 - Trying to add GPIOservice into a context  which must be forbidden
+2025-10-19 01:00:22,232 [INFO] ApiDbMcu:508 - Load IP Config File for STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0
+2025-10-19 01:00:22,389 [INFO] ApiDbMcu:508 - Load IP Config File for NUCLEO-G474RE
+2025-10-19 01:00:22,520 [INFO] ImportTextPane:218 - (OptionalMessage_ERROR) Pin16 (VP_RIF_VS_RIF1) cannot be retrieved for this MCU
+2025-10-19 01:00:22,524 [INFO] ImportTextPane:218 - (OptionalMessage_ERROR) Unable to find key (Mcu.IP6) in loaded IOC file
+2025-10-19 01:00:22,524 [INFO] ImportTextPane:218 - (OptionalMessage_ERROR) Unknown IP (dummy)
+2025-10-19 01:00:22,730 [INFO] RtosManager:558 - Registered RTOS mode: class=CMSIS, group=RTOS, mode=CMSIS_V1, owner=FREERTOS
+2025-10-19 01:00:22,730 [INFO] RtosManager:558 - Registered RTOS mode: class=CMSIS, group=RTOS2, mode=CMSIS_V2, owner=FREERTOS
+2025-10-19 01:00:22,731 [INFO] RtosManager:558 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V1, owner=FREERTOS
+2025-10-19 01:00:22,731 [INFO] RtosManager:558 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V2, owner=FREERTOS
+2025-10-19 01:00:22,731 [WARN] ModelIntegratedComponent:184 - Missing modes for component STMicroelectronics:FreeRTOS:0.0.1:STMicroelectronics:RTOS:FreeRTOS:Core:::10.2.0:
+2025-10-19 01:00:22,739 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,739 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,739 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,739 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,739 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,739 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,740 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,740 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,740 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,740 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,740 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,740 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,740 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,740 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,740 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,740 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,740 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,740 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,740 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,740 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,740 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,740 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,741 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,741 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,741 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,741 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,741 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,741 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,741 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,741 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,741 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,741 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,741 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,741 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,741 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-10-19 01:00:22,741 [WARN] ModelPack:524 - Component already loaded: STMicroelectronics:HAL Drivers:0.0.0:STMicroelectronics:Device:STMicro_Driver:XSPI:HAL::0.0.1:HAL_XSPI
+2025-10-19 01:00:25,405 [INFO] ThirdPartyModel:298 - Start build external matchings
+2025-10-19 01:00:31,717 [INFO] ThirdPartyModel:316 - End build external matchings
+2025-10-19 01:00:32,777 [INFO] UtilMem:75 - End LoadConfig() Used Memory: 900407528 Bytes (1073741824)
+2025-10-19 01:00:32,825 [WARN] ThirdParty:833 - waiting for thirdparty lock release [change project]
+2025-10-19 01:00:32,827 [INFO] ThirdParty:835 - entering critical section [change project]
+2025-10-19 01:00:32,830 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-PM33A1 1.0.0
+2025-10-19 01:00:32,835 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USBPD 4.1
+2025-10-19 01:00:32,843 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 6.0.0
+2025-10-19 01:00:32,855 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 2.0.0
+2025-10-19 01:00:32,856 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENVWB1 1.4.0
+2025-10-19 01:00:32,856 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F4 1.1.0
+2025-10-19 01:00:32,856 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics LIBJPEG 8.0.0
+2025-10-19 01:00:32,856 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-ASTRA1 2.0.2
+2025-10-19 01:00:32,856 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Avnet-IotConnect X-CUBE-IoTC-DA16k-PMOD 1.0.0
+2025-10-19 01:00:32,856 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SMBUS 2.1.0
+2025-10-19 01:00:32,858 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-WB05N 1.1.0
+2025-10-19 01:00:32,859 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ISPU 2.1.0
+2025-10-19 01:00:32,859 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-FREERTOS 1.2.0
+2025-10-19 01:00:32,859 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ST60 1.0.0
+2025-10-19 01:00:32,859 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC12 1.0.0
+2025-10-19 01:00:32,859 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLEMGR 1.2.0
+2025-10-19 01:00:32,859 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F7 1.1.0
+2025-10-19 01:00:32,859 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L5 2.0.0
+2025-10-19 01:00:32,859 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 2.0.0
+2025-10-19 01:00:32,861 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC6 3.1.0
+2025-10-19 01:00:32,861 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE1 6.2.3
+2025-10-19 01:00:32,861 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 11.0.0
+2025-10-19 01:00:32,861 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE1 6.2.4
+2025-10-19 01:00:32,861 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FreeRTOS 0.0.1
+2025-10-19 01:00:32,861 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DPower 1.2.0
+2025-10-19 01:00:32,861 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-FLIGHT1 5.0.2
+2025-10-19 01:00:32,861 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC4 2.0.5
+2025-10-19 01:00:32,861 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC4 2.0.4
+2025-10-19 01:00:32,862 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 9.0.0
+2025-10-19 01:00:32,862 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.3.0
+2025-10-19 01:00:32,862 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOF1 3.1.0
+2025-10-19 01:00:32,862 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7 3.4.0
+2025-10-19 01:00:32,862 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DISPLAY 3.0.0
+2025-10-19 01:00:32,862 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE1 7.0.0
+2025-10-19 01:00:32,862 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC10 1.0.0
+2025-10-19 01:00:32,862 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSL 5.5.0
+2025-10-19 01:00:32,862 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLEMGR 4.0.0
+2025-10-19 01:00:32,863 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-FREERTOS 1.3.1
+2025-10-19 01:00:32,863 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics HAL Drivers 0.0.0
+2025-10-19 01:00:32,863 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ST60 1.1.0
+2025-10-19 01:00:32,863 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-FREERTOS 1.3.0
+2025-10-19 01:00:32,863 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC7 1.0.1
+2025-10-19 01:00:32,863 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.14.1
+2025-10-19 01:00:32,863 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC7 1.0.0
+2025-10-19 01:00:32,863 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfTPM 3.2.0
+2025-10-19 01:00:32,863 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.26.0
+2025-10-19 01:00:32,863 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 9.3.0
+2025-10-19 01:00:32,863 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 7.2.0
+2025-10-19 01:00:32,863 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :quantropi X-CUBE-qispace-sdk-base 2.0.0
+2025-10-19 01:00:32,863 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLEMGR 3.1.0
+2025-10-19 01:00:32,863 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 10.0.0
+2025-10-19 01:00:32,863 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-STAIOTCFT 1.0.0
+2025-10-19 01:00:32,863 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-SMARTAG2 1.2.0
+2025-10-19 01:00:32,863 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-FLIGHT1 5.1.0
+2025-10-19 01:00:32,863 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 11.1.0
+2025-10-19 01:00:32,863 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WL 2.0.0
+2025-10-19 01:00:32,863 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DPower 1.3.0
+2025-10-19 01:00:32,863 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENV1 5.0.0
+2025-10-19 01:00:32,863 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 1.0.0
+2025-10-19 01:00:32,864 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfMQTT 1.19.0
+2025-10-19 01:00:32,864 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L4 2.0.0
+2025-10-19 01:00:32,864 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics ThreadX 0.0.2
+2025-10-19 01:00:32,864 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :WES I-CUBE-Cesium 1.3.0
+2025-10-19 01:00:32,864 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.1.2
+2025-10-19 01:00:32,864 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SFXS2LP1 4.0.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE2 3.3.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DISPLAY 2.2.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOF1 3.2.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.2.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ISPU 1.0.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ISPU 1.1.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7 3.3.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :RoweBots I-CUBE-UNISONRTOS 5.5.0-4
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC9 1.0.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7 2.1.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE1 7.1.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 3.0.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TCPP 4.1.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-EEPRMA1 5.2.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLEMGR 4.1.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WB 2.0.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 7.0.1
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLEMGR 1.0.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.25.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 9.4.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 7.3.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 10.1.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-STBOX1 2.0.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALGOBUILD 1.3.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 11.2.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G0 1.1.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SAFEA1 1.2.2
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC4 3.0.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :SEGGER I-CUBE-embOS 1.2.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SUBG2 5.0.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7RS 1.1.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics STM32_WPAN 1.0.0
+2025-10-19 01:00:32,865 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :EmbeddedOffice I-CUBE-FS-RTOS 1.0.1
+2025-10-19 01:00:32,866 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.0.3
+2025-10-19 01:00:32,866 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Cesanta I-CUBE-Mongoose 7.13.0
+2025-10-19 01:00:32,866 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 1.0.0
+2025-10-19 01:00:32,866 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G4 2.0.0
+2025-10-19 01:00:32,866 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-WB05N 2.0.0
+2025-10-19 01:00:32,866 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.1.0
+2025-10-19 01:00:32,866 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-ASTRA1 1.1.1
+2025-10-19 01:00:32,866 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLEMGR 1.3.0
+2025-10-19 01:00:32,866 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC7 2.0.0
+2025-10-19 01:00:32,866 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TCPP 4.2.0
+2025-10-19 01:00:32,866 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :RealThread X-CUBE-RT-Thread_Nano 4.1.1
+2025-10-19 01:00:32,866 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-SIGFOX1 3.2.0
+2025-10-19 01:00:32,866 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G4 1.0.0
+2025-10-19 01:00:32,866 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L4 1.0.0
+2025-10-19 01:00:32,866 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ISPU 2.0.0
+2025-10-19 01:00:32,866 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-EEPRMA1 5.1.0
+2025-10-19 01:00:32,866 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.16.2
+2025-10-19 01:00:32,866 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-IPS 3.1.0
+2025-10-19 01:00:32,866 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALS 1.0.2
+2025-10-19 01:00:32,866 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :emotas I-CUBE-CANOPEN 1.1.2
+2025-10-19 01:00:32,867 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.20.0
+2025-10-19 01:00:32,867 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 10.0.0
+2025-10-19 01:00:32,867 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.24.0
+2025-10-19 01:00:32,867 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :ITTIA_DB I-CUBE-ITTIADB 8.9.0
+2025-10-19 01:00:32,867 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WL 1.0.0
+2025-10-19 01:00:32,867 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-STSE01 1.0.0
+2025-10-19 01:00:32,868 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 9.1.0
+2025-10-19 01:00:32,868 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :portGmbH I-Cube-SoM-uGOAL 1.1.0
+2025-10-19 01:00:32,868 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALS 1.0.1
+2025-10-19 01:00:32,868 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ST67W61 1.0.0
+2025-10-19 01:00:32,868 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 10.2.0
+2025-10-19 01:00:32,868 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics ThreadX 1.0.0
+2025-10-19 01:00:32,868 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :SEGGER I-CUBE-embOS 1.3.1
+2025-10-19 01:00:32,869 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALGOBUILD 1.4.0
+2025-10-19 01:00:32,869 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 11.3.0
+2025-10-19 01:00:32,869 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L5 1.0.0
+2025-10-19 01:00:32,870 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-EEPRMA1 3.1.1
+2025-10-19 01:00:32,870 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7RS 1.0.0
+2025-10-19 01:00:32,870 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-ASTRA1 2.0.0
+2025-10-19 01:00:32,870 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOF1 3.4.2
+2025-10-19 01:00:32,870 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOF1 3.4.3
+2025-10-19 01:00:32,870 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Infineon AIROC-Wi-Fi-Bluetooth-STM32 1.6.1
+2025-10-19 01:00:32,870 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSH 1.4.17
+2025-10-19 01:00:32,870 [INFO] ThirdParty:841 - exiting critical section [change project]
+2025-10-19 01:00:33,490 [INFO] PinOutPanel:1589 - setPackage(No Configuration,No Configuration)
+2025-10-19 01:00:33,492 [INFO] PinOutPanel:1589 - setPackage(STM32G474RETx,LQFP64)
+2025-10-19 01:00:34,896 [INFO] UtilMem:75 - Before build in PCC Used Memory: 973392088 Bytes (1073741824)
+2025-10-19 01:00:36,923 [INFO] UtilMem:75 - After build in PCC Used Memory: 893388800 Bytes (1073741824)
+2025-10-19 01:00:37,044 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,044 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,044 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,044 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,044 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,048 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,050 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,050 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,050 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,050 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,050 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,050 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,052 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,053 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,053 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,053 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,053 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,053 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,054 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,055 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,055 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,055 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,055 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,055 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,055 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,056 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,056 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,056 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,057 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,060 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,063 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,063 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,064 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,064 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,064 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,064 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,064 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,065 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,065 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,065 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,065 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,066 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,066 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,067 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,067 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,067 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,067 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,068 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,068 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,068 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,068 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,069 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,069 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,069 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,070 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,070 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,070 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,071 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,071 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,071 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,071 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,072 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,073 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,073 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,073 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,073 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,074 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,074 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,074 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,078 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,079 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,081 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,082 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,082 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,083 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,083 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,083 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,084 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,085 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-10-19 01:00:37,515 [INFO] CADModel:165 - CPN selected for project levelSTM32G474RET6
+2025-10-19 01:00:37,515 [INFO] CADModel:114 - Register for checkConnection events
+2025-10-19 01:00:37,562 [INFO] OpenFileManager:385 - Restore cursor
+2025-10-19 01:00:43,900 [WARN] MainPanel:436 - Warning: This peripheral has no parameters to be configured
+2025-10-19 01:00:45,131 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,540x244,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-10-19 01:00:49,315 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 877922816 Bytes (1073741824)
+2025-10-19 01:00:51,539 [ERROR] IocParser:95 - Exception caught: null
+2025-10-19 01:00:51,590 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 937691648 Bytes (1073741824)
+2025-10-19 01:00:52,094 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: TIM1_8G4
+2025-10-19 01:00:52,094 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NUCLEO-G474RE
+2025-10-19 01:00:52,094 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2025-10-19 01:00:52,094 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2025-10-19 01:00:52,094 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2025-10-19 01:00:52,094 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: USART
+2025-10-19 01:00:52,094 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0
+2025-10-19 01:00:52,094 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: CORDIC
+2025-10-19 01:00:52,094 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2025-10-19 01:00:52,095 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_GCC' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:00:52,095 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:00:52,095 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:00:52,096 [WARN] ThirdPartyIpManager:480 - Condition 'CM4_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:00:52,096 [WARN] ThirdPartyIpManager:480 - Condition 'CM4_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:00:52,096 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_GCC' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:00:52,096 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:00:52,096 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:00:52,129 [INFO] CodeGenerator:882 - code generatio: config db path: D:\ST\STM32CubeIDE_1.16.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.14.0.202502271554\\db\
+2025-10-19 01:00:52,323 [INFO] IP:3329 - RTE Config file name : RTE_Component
+2025-10-19 01:00:52,323 [INFO] IP:3347 - RTE template : RTE_Components.ftl
+2025-10-19 01:00:52,339 [ERROR] IocParser:95 - Exception caught: null
+2025-10-19 01:00:52,365 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\license.tmp_save
+2025-10-19 01:00:52,760 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\license.tmp
+2025-10-19 01:00:52,840 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\gpio.tmp_save
+2025-10-19 01:00:53,014 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\gpio.tmp
+2025-10-19 01:00:53,440 [INFO] Middleware:1452 - No code input for Bsp Dependency
+2025-10-19 01:00:53,501 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Inc\stm32g4xx_nucleo_conf.h_save
+2025-10-19 01:00:53,606 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Inc\stm32g4xx_nucleo_conf.h
+2025-10-19 01:00:53,611 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_inc.tmp_save
+2025-10-19 01:00:53,708 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_inc.tmp
+2025-10-19 01:00:53,714 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_vars.tmp_save
+2025-10-19 01:00:53,773 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_vars.tmp
+2025-10-19 01:00:53,785 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_init.tmp_save
+2025-10-19 01:00:53,872 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_init.tmp
+2025-10-19 01:00:53,878 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_before_while.tmp_save
+2025-10-19 01:00:53,945 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_before_while.tmp
+2025-10-19 01:00:53,949 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_inside_while.tmp_save
+2025-10-19 01:00:54,018 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_inside_while.tmp
+2025-10-19 01:00:54,022 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_fct.tmp_save
+2025-10-19 01:00:54,091 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_fct.tmp
+2025-10-19 01:00:54,097 [INFO] Middleware:1452 - No code input for Bsp Dependency
+2025-10-19 01:00:54,127 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Src\stm32g4xx_it.c_save
+2025-10-19 01:00:54,596 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Src\stm32g4xx_it.c
+2025-10-19 01:00:54,633 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Inc\stm32g4xx_it.h_save
+2025-10-19 01:00:54,713 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Inc\stm32g4xx_it.h
+2025-10-19 01:00:54,794 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Src\stm32g4xx_hal_msp.c_save
+2025-10-19 01:00:55,048 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Src\stm32g4xx_hal_msp.c
+2025-10-19 01:00:55,055 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\system.tmp_save
+2025-10-19 01:00:55,131 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\system.tmp
+2025-10-19 01:00:55,182 [INFO] CodeEngine:319 - oldGeneratedFile, E:\TFU\stm\test\Core\Inc\stm32g4xx_hal_conf.h_save
+2025-10-19 01:00:55,371 [INFO] CodeEngine:343 - Generated code: E:\TFU\stm\test\Core\Inc\stm32g4xx_hal_conf.h
+2025-10-19 01:00:55,453 [WARN] IPConfigManager:3174 - Warning: the RefConfig RCC_CommonPeriphClockConfig is not available in your config.xml file
+2025-10-19 01:00:55,459 [INFO] ApiDbMcu:508 - Load IP Config File for CORDIC
+2025-10-19 01:00:55,488 [INFO] ApiDbMcu:508 - Load IP Config File for TIM2
+2025-10-19 01:00:55,501 [INFO] ApiDbMcu:508 - Load IP Config File for USART2
+2025-10-19 01:00:55,503 [INFO] ApiDbMcu:508 - Load IP Config File for RCC
+2025-10-19 01:00:55,506 [WARN] IPConfigManager:3747 - IP not found : TIM
+2025-10-19 01:00:55,508 [WARN] CodeGenerator:4198 - IP not found : null
+2025-10-19 01:00:55,531 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Inc\main.h_save
+2025-10-19 01:00:55,750 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Inc\main.h
+2025-10-19 01:00:55,778 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Src\main.c_save
+2025-10-19 01:00:55,977 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Src\main.c
+2025-10-19 01:00:56,800 [INFO] ProjectBuilder:3324 - Time for Copy HAL[1] : 567mS.
+2025-10-19 01:00:56,800 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_GCC' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:00:56,800 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:00:56,800 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:00:56,801 [WARN] ThirdPartyIpManager:480 - Condition 'CM4_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:00:56,801 [WARN] ThirdPartyIpManager:480 - Condition 'CM4_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:00:56,801 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_GCC' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:00:56,801 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:00:56,801 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:00:56,818 [INFO] ProjectBuilder:9132 - Time for Copy ThirdParty[1] : 16mS.
+2025-10-19 01:00:56,824 [INFO] ProjectBuilder:4912 - Project Generator version: 4.6.0-B36
+2025-10-19 01:00:56,922 [INFO] ConfigFileManager:1590 - The Die is : DIE469
+2025-10-19 01:00:56,949 [INFO] ApiDbMcu:508 - Load IP Config File for FATFS
+2025-10-19 01:00:56,969 [INFO] ApiDbMcu:508 - Load IP Config File for FREERTOS
+2025-10-19 01:00:56,981 [INFO] ApiDbMcu:508 - Load IP Config File for USBPD
+2025-10-19 01:00:56,993 [INFO] ApiDbMcu:508 - Load IP Config File for USB_DEVICE
+2025-10-19 01:01:00,367 [INFO] ProjectBuilder:5191 - Time for Generating toolchain IDE Files: 3542mS.
+2025-10-19 01:01:00,367 [INFO] ProjectBuilder:3181 - Time for Copy CMSIS : 0mS.
+2025-10-19 01:01:00,376 [INFO] ProjectBuilder:3181 - Time for Copy CMSIS : 1mS.
+2025-10-19 01:01:24,465 [WARN] MainPanel:436 - Warning: This peripheral has no parameters to be configured
+2025-10-19 01:01:26,048 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,540x244,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-10-19 01:01:27,724 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-10-19 01:01:30,113 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 864028672 Bytes (1073741824)
+2025-10-19 01:01:31,549 [ERROR] IocParser:95 - Exception caught: null
+2025-10-19 01:01:31,875 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 923797504 Bytes (1073741824)
+2025-10-19 01:01:32,057 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: TIM1_8G4
+2025-10-19 01:01:32,057 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NUCLEO-G474RE
+2025-10-19 01:01:32,057 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2025-10-19 01:01:32,057 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2025-10-19 01:01:32,057 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2025-10-19 01:01:32,057 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: USART
+2025-10-19 01:01:32,057 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0
+2025-10-19 01:01:32,057 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: CORDIC
+2025-10-19 01:01:32,058 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2025-10-19 01:01:32,058 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_GCC' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:01:32,058 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:01:32,058 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:01:32,059 [WARN] ThirdPartyIpManager:480 - Condition 'CM4_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:01:32,059 [WARN] ThirdPartyIpManager:480 - Condition 'CM4_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:01:32,059 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_GCC' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:01:32,059 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:01:32,059 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:01:32,061 [INFO] CodeGenerator:882 - code generatio: config db path: D:\ST\STM32CubeIDE_1.16.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.14.0.202502271554\\db\
+2025-10-19 01:01:32,193 [INFO] IP:3329 - RTE Config file name : RTE_Component
+2025-10-19 01:01:32,193 [INFO] IP:3347 - RTE template : RTE_Components.ftl
+2025-10-19 01:01:32,199 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\license.tmp_save
+2025-10-19 01:01:32,350 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\license.tmp
+2025-10-19 01:01:32,393 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\gpio.tmp_save
+2025-10-19 01:01:32,534 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\gpio.tmp
+2025-10-19 01:01:32,710 [INFO] Middleware:1452 - No code input for Bsp Dependency
+2025-10-19 01:01:32,732 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Inc\stm32g4xx_nucleo_conf.h_save
+2025-10-19 01:01:32,837 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Inc\stm32g4xx_nucleo_conf.h
+2025-10-19 01:01:32,842 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_inc.tmp_save
+2025-10-19 01:01:32,936 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_inc.tmp
+2025-10-19 01:01:32,942 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_vars.tmp_save
+2025-10-19 01:01:32,991 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_vars.tmp
+2025-10-19 01:01:32,995 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_init.tmp_save
+2025-10-19 01:01:33,067 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_init.tmp
+2025-10-19 01:01:33,073 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_before_while.tmp_save
+2025-10-19 01:01:33,123 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_before_while.tmp
+2025-10-19 01:01:33,134 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_inside_while.tmp_save
+2025-10-19 01:01:33,197 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_inside_while.tmp
+2025-10-19 01:01:33,201 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_fct.tmp_save
+2025-10-19 01:01:33,252 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_fct.tmp
+2025-10-19 01:01:33,257 [INFO] Middleware:1452 - No code input for Bsp Dependency
+2025-10-19 01:01:33,286 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Src\stm32g4xx_it.c_save
+2025-10-19 01:01:33,422 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Src\stm32g4xx_it.c
+2025-10-19 01:01:33,431 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Inc\stm32g4xx_it.h_save
+2025-10-19 01:01:33,518 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Inc\stm32g4xx_it.h
+2025-10-19 01:01:33,562 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Src\stm32g4xx_hal_msp.c_save
+2025-10-19 01:01:33,704 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Src\stm32g4xx_hal_msp.c
+2025-10-19 01:01:33,721 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\system.tmp_save
+2025-10-19 01:01:33,789 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\system.tmp
+2025-10-19 01:01:33,813 [INFO] CodeEngine:319 - oldGeneratedFile, E:\TFU\stm\test\Core\Inc\stm32g4xx_hal_conf.h_save
+2025-10-19 01:01:33,925 [INFO] CodeEngine:343 - Generated code: E:\TFU\stm\test\Core\Inc\stm32g4xx_hal_conf.h
+2025-10-19 01:01:33,976 [WARN] IPConfigManager:3174 - Warning: the RefConfig RCC_CommonPeriphClockConfig is not available in your config.xml file
+2025-10-19 01:01:33,981 [WARN] IPConfigManager:3747 - IP not found : TIM
+2025-10-19 01:01:33,982 [WARN] CodeGenerator:4198 - IP not found : null
+2025-10-19 01:01:34,003 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Inc\main.h_save
+2025-10-19 01:01:34,124 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Inc\main.h
+2025-10-19 01:01:34,143 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Src\main.c_save
+2025-10-19 01:01:34,296 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Src\main.c
+2025-10-19 01:01:34,893 [INFO] ProjectBuilder:3324 - Time for Copy HAL[1] : 383mS.
+2025-10-19 01:01:34,894 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_GCC' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:01:34,894 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:01:34,894 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:01:34,894 [WARN] ThirdPartyIpManager:480 - Condition 'CM4_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:01:34,894 [WARN] ThirdPartyIpManager:480 - Condition 'CM4_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:01:34,894 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_GCC' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:01:34,894 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:01:34,894 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:01:34,909 [INFO] ProjectBuilder:9132 - Time for Copy ThirdParty[1] : 14mS.
+2025-10-19 01:01:34,915 [INFO] ProjectBuilder:4912 - Project Generator version: 4.6.0-B36
+2025-10-19 01:01:35,025 [INFO] ConfigFileManager:1590 - The Die is : DIE469
+2025-10-19 01:01:36,654 [INFO] ProjectBuilder:5191 - Time for Generating toolchain IDE Files: 1739mS.
+2025-10-19 01:01:36,655 [INFO] ProjectBuilder:3181 - Time for Copy CMSIS : 1mS.
+2025-10-19 01:01:36,659 [INFO] ProjectBuilder:3181 - Time for Copy CMSIS : 0mS.
+2025-10-19 01:02:22,283 [WARN] MainPanel:436 - Warning: This peripheral has no parameters to be configured
+2025-10-19 01:02:24,269 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,540x244,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-10-19 01:02:40,168 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 935856128 Bytes (1073741824)
+2025-10-19 01:02:41,788 [ERROR] IocParser:95 - Exception caught: null
+2025-10-19 01:02:41,839 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 850008120 Bytes (1073741824)
+2025-10-19 01:02:44,455 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 930226232 Bytes (1073741824)
+2025-10-19 01:02:44,590 [ERROR] IocParser:95 - Exception caught: null
+2025-10-19 01:02:44,608 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: TIM1_8G4
+2025-10-19 01:02:44,608 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NUCLEO-G474RE
+2025-10-19 01:02:44,608 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2025-10-19 01:02:44,608 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2025-10-19 01:02:44,608 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2025-10-19 01:02:44,608 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: USART
+2025-10-19 01:02:44,608 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0
+2025-10-19 01:02:44,608 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: CORDIC
+2025-10-19 01:02:44,608 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2025-10-19 01:02:44,609 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_GCC' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:02:44,609 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:02:44,609 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:02:44,609 [WARN] ThirdPartyIpManager:480 - Condition 'CM4_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:02:44,609 [WARN] ThirdPartyIpManager:480 - Condition 'CM4_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:02:44,609 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_GCC' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:02:44,609 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:02:44,609 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:02:44,610 [INFO] CodeGenerator:882 - code generatio: config db path: D:\ST\STM32CubeIDE_1.16.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.14.0.202502271554\\db\
+2025-10-19 01:02:44,761 [INFO] IP:3329 - RTE Config file name : RTE_Component
+2025-10-19 01:02:44,761 [INFO] IP:3347 - RTE template : RTE_Components.ftl
+2025-10-19 01:02:44,767 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\license.tmp_save
+2025-10-19 01:02:44,910 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\license.tmp
+2025-10-19 01:02:44,946 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\gpio.tmp_save
+2025-10-19 01:02:45,061 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\gpio.tmp
+2025-10-19 01:02:45,211 [INFO] Middleware:1452 - No code input for Bsp Dependency
+2025-10-19 01:02:45,226 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Inc\stm32g4xx_nucleo_conf.h_save
+2025-10-19 01:02:45,332 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Inc\stm32g4xx_nucleo_conf.h
+2025-10-19 01:02:45,339 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_inc.tmp_save
+2025-10-19 01:02:45,397 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_inc.tmp
+2025-10-19 01:02:45,401 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_vars.tmp_save
+2025-10-19 01:02:45,455 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_vars.tmp
+2025-10-19 01:02:45,460 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_init.tmp_save
+2025-10-19 01:02:45,509 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_init.tmp
+2025-10-19 01:02:45,513 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_before_while.tmp_save
+2025-10-19 01:02:45,571 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_before_while.tmp
+2025-10-19 01:02:45,574 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_inside_while.tmp_save
+2025-10-19 01:02:45,646 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_inside_while.tmp
+2025-10-19 01:02:45,649 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_fct.tmp_save
+2025-10-19 01:02:45,699 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_fct.tmp
+2025-10-19 01:02:45,704 [INFO] Middleware:1452 - No code input for Bsp Dependency
+2025-10-19 01:02:45,731 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Src\stm32g4xx_it.c_save
+2025-10-19 01:02:45,863 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Src\stm32g4xx_it.c
+2025-10-19 01:02:45,882 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Inc\stm32g4xx_it.h_save
+2025-10-19 01:02:45,959 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Inc\stm32g4xx_it.h
+2025-10-19 01:02:46,001 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Src\stm32g4xx_hal_msp.c_save
+2025-10-19 01:02:46,124 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Src\stm32g4xx_hal_msp.c
+2025-10-19 01:02:46,129 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\system.tmp_save
+2025-10-19 01:02:46,191 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\system.tmp
+2025-10-19 01:02:46,213 [INFO] CodeEngine:319 - oldGeneratedFile, E:\TFU\stm\test\Core\Inc\stm32g4xx_hal_conf.h_save
+2025-10-19 01:02:46,331 [INFO] CodeEngine:343 - Generated code: E:\TFU\stm\test\Core\Inc\stm32g4xx_hal_conf.h
+2025-10-19 01:02:46,358 [WARN] IPConfigManager:3174 - Warning: the RefConfig RCC_CommonPeriphClockConfig is not available in your config.xml file
+2025-10-19 01:02:46,363 [WARN] IPConfigManager:3747 - IP not found : TIM
+2025-10-19 01:02:46,364 [WARN] CodeGenerator:4198 - IP not found : null
+2025-10-19 01:02:46,385 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Inc\main.h_save
+2025-10-19 01:02:46,485 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Inc\main.h
+2025-10-19 01:02:46,503 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Src\main.c_save
+2025-10-19 01:02:46,633 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Src\main.c
+2025-10-19 01:02:47,180 [INFO] ProjectBuilder:3324 - Time for Copy HAL[1] : 334mS.
+2025-10-19 01:02:47,181 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_GCC' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:02:47,181 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:02:47,181 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:02:47,181 [WARN] ThirdPartyIpManager:480 - Condition 'CM4_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:02:47,181 [WARN] ThirdPartyIpManager:480 - Condition 'CM4_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:02:47,181 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_GCC' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:02:47,181 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:02:47,181 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:02:47,198 [INFO] ProjectBuilder:9132 - Time for Copy ThirdParty[1] : 16mS.
+2025-10-19 01:02:47,204 [INFO] ProjectBuilder:4912 - Project Generator version: 4.6.0-B36
+2025-10-19 01:02:47,285 [INFO] ConfigFileManager:1590 - The Die is : DIE469
+2025-10-19 01:02:48,855 [INFO] ProjectBuilder:5191 - Time for Generating toolchain IDE Files: 1651mS.
+2025-10-19 01:02:48,856 [INFO] ProjectBuilder:3181 - Time for Copy CMSIS : 1mS.
+2025-10-19 01:02:48,869 [INFO] ProjectBuilder:3181 - Time for Copy CMSIS : 0mS.
+2025-10-19 01:04:11,772 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 928514048 Bytes (1073741824)
+2025-10-19 01:04:13,169 [ERROR] IocParser:95 - Exception caught: null
+2025-10-19 01:04:13,541 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 846012160 Bytes (1073741824)
+2025-10-19 01:04:13,681 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: TIM1_8G4
+2025-10-19 01:04:13,681 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NUCLEO-G474RE
+2025-10-19 01:04:13,681 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2025-10-19 01:04:13,681 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2025-10-19 01:04:13,682 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2025-10-19 01:04:13,682 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: USART
+2025-10-19 01:04:13,682 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0
+2025-10-19 01:04:13,683 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2025-10-19 01:04:13,683 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_GCC' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:04:13,683 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:04:13,684 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:04:13,684 [WARN] ThirdPartyIpManager:480 - Condition 'CM4_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:04:13,684 [WARN] ThirdPartyIpManager:480 - Condition 'CM4_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:04:13,684 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_GCC' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:04:13,684 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:04:13,684 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:04:13,685 [INFO] CodeGenerator:882 - code generatio: config db path: D:\ST\STM32CubeIDE_1.16.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.14.0.202502271554\\db\
+2025-10-19 01:04:13,778 [INFO] IP:3329 - RTE Config file name : RTE_Component
+2025-10-19 01:04:13,778 [INFO] IP:3347 - RTE template : RTE_Components.ftl
+2025-10-19 01:04:13,784 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\license.tmp_save
+2025-10-19 01:04:13,880 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\license.tmp
+2025-10-19 01:04:13,909 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\gpio.tmp_save
+2025-10-19 01:04:13,997 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\gpio.tmp
+2025-10-19 01:04:14,151 [INFO] Middleware:1452 - No code input for Bsp Dependency
+2025-10-19 01:04:14,164 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Inc\stm32g4xx_nucleo_conf.h_save
+2025-10-19 01:04:14,243 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Inc\stm32g4xx_nucleo_conf.h
+2025-10-19 01:04:14,247 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_inc.tmp_save
+2025-10-19 01:04:14,293 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_inc.tmp
+2025-10-19 01:04:14,297 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_vars.tmp_save
+2025-10-19 01:04:14,344 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_vars.tmp
+2025-10-19 01:04:14,348 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_init.tmp_save
+2025-10-19 01:04:14,394 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_init.tmp
+2025-10-19 01:04:14,399 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_before_while.tmp_save
+2025-10-19 01:04:14,448 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_before_while.tmp
+2025-10-19 01:04:14,452 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_inside_while.tmp_save
+2025-10-19 01:04:14,498 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_inside_while.tmp
+2025-10-19 01:04:14,501 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_fct.tmp_save
+2025-10-19 01:04:14,551 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_fct.tmp
+2025-10-19 01:04:14,556 [INFO] Middleware:1452 - No code input for Bsp Dependency
+2025-10-19 01:04:14,579 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Src\stm32g4xx_it.c_save
+2025-10-19 01:04:14,703 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Src\stm32g4xx_it.c
+2025-10-19 01:04:14,710 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Inc\stm32g4xx_it.h_save
+2025-10-19 01:04:14,784 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Inc\stm32g4xx_it.h
+2025-10-19 01:04:14,832 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Src\stm32g4xx_hal_msp.c_save
+2025-10-19 01:04:14,963 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Src\stm32g4xx_hal_msp.c
+2025-10-19 01:04:14,968 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\system.tmp_save
+2025-10-19 01:04:15,031 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\system.tmp
+2025-10-19 01:04:15,053 [INFO] CodeEngine:319 - oldGeneratedFile, E:\TFU\stm\test\Core\Inc\stm32g4xx_hal_conf.h_save
+2025-10-19 01:04:15,163 [INFO] CodeEngine:343 - Generated code: E:\TFU\stm\test\Core\Inc\stm32g4xx_hal_conf.h
+2025-10-19 01:04:15,199 [WARN] IPConfigManager:3174 - Warning: the RefConfig RCC_CommonPeriphClockConfig is not available in your config.xml file
+2025-10-19 01:04:15,203 [WARN] IPConfigManager:3747 - IP not found : TIM
+2025-10-19 01:04:15,204 [WARN] CodeGenerator:4198 - IP not found : null
+2025-10-19 01:04:15,223 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Inc\main.h_save
+2025-10-19 01:04:15,299 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Inc\main.h
+2025-10-19 01:04:15,318 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Src\main.c_save
+2025-10-19 01:04:15,449 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Src\main.c
+2025-10-19 01:04:16,031 [INFO] ProjectBuilder:3324 - Time for Copy HAL[1] : 404mS.
+2025-10-19 01:04:16,031 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_GCC' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:04:16,032 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:04:16,032 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:04:16,032 [WARN] ThirdPartyIpManager:480 - Condition 'CM4_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:04:16,032 [WARN] ThirdPartyIpManager:480 - Condition 'CM4_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:04:16,032 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_GCC' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:04:16,032 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:04:16,032 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:04:16,050 [INFO] ProjectBuilder:9132 - Time for Copy ThirdParty[1] : 17mS.
+2025-10-19 01:04:16,055 [INFO] ProjectBuilder:4912 - Project Generator version: 4.6.0-B36
+2025-10-19 01:04:16,130 [INFO] ConfigFileManager:1590 - The Die is : DIE469
+2025-10-19 01:04:17,859 [INFO] ProjectBuilder:5191 - Time for Generating toolchain IDE Files: 1804mS.
+2025-10-19 01:04:17,860 [INFO] ProjectBuilder:3181 - Time for Copy CMSIS : 1mS.
+2025-10-19 01:04:17,865 [INFO] ProjectBuilder:3181 - Time for Copy CMSIS : 0mS.
+2025-10-19 01:05:12,841 [WARN] MainPanel:436 - Warning: This peripheral has no parameters to be configured
+2025-10-19 01:05:15,233 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 851734728 Bytes (1073741824)
+2025-10-19 01:05:16,661 [ERROR] IocParser:95 - Exception caught: null
+2025-10-19 01:05:16,933 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 945816736 Bytes (1073741824)
+2025-10-19 01:05:17,113 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: TIM1_8G4
+2025-10-19 01:05:17,113 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NUCLEO-G474RE
+2025-10-19 01:05:17,113 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2025-10-19 01:05:17,113 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2025-10-19 01:05:17,113 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2025-10-19 01:05:17,113 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: USART
+2025-10-19 01:05:17,113 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0
+2025-10-19 01:05:17,113 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: CORDIC
+2025-10-19 01:05:17,114 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2025-10-19 01:05:17,114 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_GCC' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:05:17,114 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:05:17,114 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:05:17,114 [WARN] ThirdPartyIpManager:480 - Condition 'CM4_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:05:17,114 [WARN] ThirdPartyIpManager:480 - Condition 'CM4_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:05:17,114 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_GCC' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:05:17,115 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:05:17,115 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:05:17,115 [INFO] CodeGenerator:882 - code generatio: config db path: D:\ST\STM32CubeIDE_1.16.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.14.0.202502271554\\db\
+2025-10-19 01:05:17,207 [INFO] IP:3329 - RTE Config file name : RTE_Component
+2025-10-19 01:05:17,207 [INFO] IP:3347 - RTE template : RTE_Components.ftl
+2025-10-19 01:05:17,214 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\license.tmp_save
+2025-10-19 01:05:17,337 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\license.tmp
+2025-10-19 01:05:17,365 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\gpio.tmp_save
+2025-10-19 01:05:17,472 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\gpio.tmp
+2025-10-19 01:05:17,680 [INFO] Middleware:1452 - No code input for Bsp Dependency
+2025-10-19 01:05:17,695 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Inc\stm32g4xx_nucleo_conf.h_save
+2025-10-19 01:05:17,793 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Inc\stm32g4xx_nucleo_conf.h
+2025-10-19 01:05:17,799 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_inc.tmp_save
+2025-10-19 01:05:17,855 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_inc.tmp
+2025-10-19 01:05:17,859 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_vars.tmp_save
+2025-10-19 01:05:17,914 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_vars.tmp
+2025-10-19 01:05:17,918 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_init.tmp_save
+2025-10-19 01:05:17,969 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_init.tmp
+2025-10-19 01:05:17,975 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_before_while.tmp_save
+2025-10-19 01:05:18,033 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_before_while.tmp
+2025-10-19 01:05:18,037 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_inside_while.tmp_save
+2025-10-19 01:05:18,088 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_inside_while.tmp
+2025-10-19 01:05:18,093 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_fct.tmp_save
+2025-10-19 01:05:18,148 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_fct.tmp
+2025-10-19 01:05:18,153 [INFO] Middleware:1452 - No code input for Bsp Dependency
+2025-10-19 01:05:18,179 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Src\stm32g4xx_it.c_save
+2025-10-19 01:05:18,354 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Src\stm32g4xx_it.c
+2025-10-19 01:05:18,363 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Inc\stm32g4xx_it.h_save
+2025-10-19 01:05:18,458 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Inc\stm32g4xx_it.h
+2025-10-19 01:05:18,488 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Src\stm32g4xx_hal_msp.c_save
+2025-10-19 01:05:18,665 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Src\stm32g4xx_hal_msp.c
+2025-10-19 01:05:18,681 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\system.tmp_save
+2025-10-19 01:05:18,745 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\system.tmp
+2025-10-19 01:05:18,769 [INFO] CodeEngine:319 - oldGeneratedFile, E:\TFU\stm\test\Core\Inc\stm32g4xx_hal_conf.h_save
+2025-10-19 01:05:18,923 [INFO] CodeEngine:343 - Generated code: E:\TFU\stm\test\Core\Inc\stm32g4xx_hal_conf.h
+2025-10-19 01:05:18,959 [WARN] IPConfigManager:3174 - Warning: the RefConfig RCC_CommonPeriphClockConfig is not available in your config.xml file
+2025-10-19 01:05:18,964 [WARN] IPConfigManager:3747 - IP not found : TIM
+2025-10-19 01:05:18,965 [WARN] CodeGenerator:4198 - IP not found : null
+2025-10-19 01:05:18,986 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Inc\main.h_save
+2025-10-19 01:05:19,089 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Inc\main.h
+2025-10-19 01:05:19,108 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Src\main.c_save
+2025-10-19 01:05:19,244 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Src\main.c
+2025-10-19 01:05:19,758 [INFO] ProjectBuilder:3324 - Time for Copy HAL[1] : 335mS.
+2025-10-19 01:05:19,759 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_GCC' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:05:19,759 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:05:19,759 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:05:19,759 [WARN] ThirdPartyIpManager:480 - Condition 'CM4_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:05:19,759 [WARN] ThirdPartyIpManager:480 - Condition 'CM4_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:05:19,759 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_GCC' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:05:19,759 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:05:19,759 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:05:19,775 [INFO] ProjectBuilder:9132 - Time for Copy ThirdParty[1] : 15mS.
+2025-10-19 01:05:19,781 [INFO] ProjectBuilder:4912 - Project Generator version: 4.6.0-B36
+2025-10-19 01:05:19,863 [INFO] ConfigFileManager:1590 - The Die is : DIE469
+2025-10-19 01:05:22,015 [INFO] ProjectBuilder:5191 - Time for Generating toolchain IDE Files: 2235mS.
+2025-10-19 01:05:22,016 [INFO] ProjectBuilder:3181 - Time for Copy CMSIS : 0mS.
+2025-10-19 01:05:22,033 [INFO] ProjectBuilder:3181 - Time for Copy CMSIS : 0mS.
+2025-10-19 01:08:44,365 [INFO] Gpio:277 - dependency for GPIO [USART2]
+2025-10-19 01:09:19,991 [INFO] CADModel:198 - CPN selected (Project mode): STM32G474RET6
+2025-10-19 01:09:19,992 [INFO] CADModel:200 - Internet connection configuration mode: 1
+2025-10-19 01:09:19,992 [INFO] CADModel:203 - rpn retrievedSTM32G474RE
+2025-10-19 01:09:20,014 [INFO] WebAppUi:325 - Instantiating new browser for Project
+2025-10-19 01:09:20,392 [INFO] WebAppUi:1224 - Register for checkConnection events
+2025-10-19 01:09:20,393 [INFO] WebAppUi:1259 - Apply proxy settings
+2025-10-19 01:09:20,393 [INFO] WebAppUi:1297 - Chromium requires no authentication
+2025-10-19 01:09:20,393 [INFO] WebAppUi:1283 - Direct internet connection detected
+2025-10-19 01:09:20,402 [INFO] WebAppUi:1155 - Web application path used D:\ST\STM32CubeIDE_1.16.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.14.0.202502271554\db\plugins\mcufinder\reactClient\index.html
+2025-10-19 01:09:20,444 [INFO] WebAppUi:927 - Path where api_config.json is located C:\Users\danie\.stmcufinder\plugins\mcufinder//mcu/api_config.json
+2025-10-19 01:09:20,444 [INFO] WebAppUi:928 - Setting api config in window object
+2025-10-19 01:09:20,506 [INFO] WebAppUi:936 - Path where cad_preferences.json is located C:\Users\danie/.stm32cubeide/
+2025-10-19 01:09:20,506 [INFO] WebAppUi:937 - Setting consent info in window object
+2025-10-19 01:09:20,820 [INFO] WebAppUi:832 - Allow Downloads
+2025-10-19 01:09:20,821 [INFO] WebAppUi:325 - Instantiating new browser for Finder
+2025-10-19 01:09:21,046 [INFO] WebAppUi:1224 - Register for checkConnection events
+2025-10-19 01:09:21,046 [INFO] WebAppUi:1259 - Apply proxy settings
+2025-10-19 01:09:21,046 [INFO] WebAppUi:1297 - Chromium requires no authentication
+2025-10-19 01:09:21,047 [INFO] WebAppUi:1283 - Direct internet connection detected
+2025-10-19 01:09:21,054 [INFO] WebAppUi:1155 - Web application path used D:\ST\STM32CubeIDE_1.16.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.14.0.202502271554\db\plugins\mcufinder\reactClient\index.html
+2025-10-19 01:09:21,067 [INFO] WebAppUi:927 - Path where api_config.json is located C:\Users\danie\.stmcufinder\plugins\mcufinder//mcu/api_config.json
+2025-10-19 01:09:21,067 [INFO] WebAppUi:928 - Setting api config in window object
+2025-10-19 01:09:21,123 [INFO] WebAppUi:936 - Path where cad_preferences.json is located C:\Users\danie/.stm32cubeide/
+2025-10-19 01:09:21,123 [INFO] WebAppUi:937 - Setting consent info in window object
+2025-10-19 01:09:21,264 [INFO] WebAppUi:1089 - Web application message: [UlApiManager component] Connecting to SSO
+2025-10-19 01:09:21,323 [INFO] WebAppUi:832 - Allow Downloads
+2025-10-19 01:09:21,324 [INFO] WebAppUi:653 - RPN selected STM32G474RE
+2025-10-19 01:09:21,324 [INFO] WebAppUi:654 - RefName selected STM32G474RETx
+2025-10-19 01:09:21,324 [INFO] WebAppUi:655 - CPN selected STM32G474RET6
+2025-10-19 01:09:21,331 [INFO] WebAppUi:818 - Which Bigleton in use 2 and which CPN is about STM32G474RET6
+2025-10-19 01:09:21,335 [INFO] WebAppUi:692 - Have injected Javascript into web application
+2025-10-19 01:09:21,336 [INFO] WebAppUiContainer:153 - Web application run mode: Project CPN: STM32G474RET6
+2025-10-19 01:09:21,727 [INFO] WebAppUi:1089 - Web application message: [UlApiManager component] Connecting to SSO
+2025-10-19 01:09:22,042 [INFO] WebAppUi:1089 - Web application message: [UlApiManager component] Connected to Ultra Librarian SSO
+2025-10-19 01:09:22,043 [INFO] WebAppUi:1089 - Web application message: [UlApiManager component] Connected to Ultra Librarian API
+2025-10-19 01:09:22,309 [INFO] WebAppUi:1089 - Web application message: [UlApiManager component] Connected to Ultra Librarian SSO
+2025-10-19 01:09:22,310 [INFO] WebAppUi:1089 - Web application message: [UlApiManager component] Connected to Ultra Librarian API
+2025-10-19 01:09:22,839 [INFO] WebAppUi:1089 - Web application message: CAD resources feature launch attempt
+2025-10-19 01:09:24,647 [INFO] WebAppUi:927 - Path where api_config.json is located C:\Users\danie\.stmcufinder\plugins\mcufinder//mcu/api_config.json
+2025-10-19 01:09:24,648 [INFO] WebAppUi:928 - Setting api config in window object
+2025-10-19 01:09:24,693 [INFO] WebAppUi:936 - Path where cad_preferences.json is located C:\Users\danie/.stm32cubeide/
+2025-10-19 01:09:24,693 [INFO] WebAppUi:937 - Setting consent info in window object
+2025-10-19 01:09:25,969 [INFO] WebAppUi:1089 - Web application message: THREE.WebGLRenderer 101
+2025-10-19 01:10:06,609 [WARN] MainPanel:436 - Warning: This peripheral has no parameters to be configured
+2025-10-19 01:10:07,746 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,540x244,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-10-19 01:10:11,742 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 1006036184 Bytes (1073741824)
+2025-10-19 01:10:13,390 [ERROR] IocParser:95 - Exception caught: null
+2025-10-19 01:10:13,810 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 912055912 Bytes (1073741824)
+2025-10-19 01:10:14,268 [ERROR] IocParser:95 - Exception caught: null
+2025-10-19 01:10:14,478 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: FMAC
+2025-10-19 01:10:14,478 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: TIM1_8G4
+2025-10-19 01:10:14,478 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NUCLEO-G474RE
+2025-10-19 01:10:14,478 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2025-10-19 01:10:14,478 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2025-10-19 01:10:14,478 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2025-10-19 01:10:14,478 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: USART
+2025-10-19 01:10:14,478 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0
+2025-10-19 01:10:14,478 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: CORDIC
+2025-10-19 01:10:14,478 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2025-10-19 01:10:14,479 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_GCC' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:10:14,479 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:10:14,479 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:10:14,479 [WARN] ThirdPartyIpManager:480 - Condition 'CM4_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:10:14,479 [WARN] ThirdPartyIpManager:480 - Condition 'CM4_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:10:14,479 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_GCC' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:10:14,479 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:10:14,479 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:10:14,481 [INFO] CodeGenerator:882 - code generatio: config db path: D:\ST\STM32CubeIDE_1.16.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.14.0.202502271554\\db\
+2025-10-19 01:10:14,729 [INFO] IP:3329 - RTE Config file name : RTE_Component
+2025-10-19 01:10:14,729 [INFO] IP:3347 - RTE template : RTE_Components.ftl
+2025-10-19 01:10:14,763 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\license.tmp_save
+2025-10-19 01:10:16,533 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\license.tmp
+2025-10-19 01:10:17,079 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\gpio.tmp_save
+2025-10-19 01:10:17,348 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\gpio.tmp
+2025-10-19 01:10:17,940 [INFO] Middleware:1452 - No code input for Bsp Dependency
+2025-10-19 01:10:17,961 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Inc\stm32g4xx_nucleo_conf.h_save
+2025-10-19 01:10:18,078 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Inc\stm32g4xx_nucleo_conf.h
+2025-10-19 01:10:18,082 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_inc.tmp_save
+2025-10-19 01:10:18,170 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_inc.tmp
+2025-10-19 01:10:18,179 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_vars.tmp_save
+2025-10-19 01:10:18,287 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_vars.tmp
+2025-10-19 01:10:18,298 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_init.tmp_save
+2025-10-19 01:10:18,377 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_init.tmp
+2025-10-19 01:10:18,383 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_before_while.tmp_save
+2025-10-19 01:10:18,449 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_before_while.tmp
+2025-10-19 01:10:18,454 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_inside_while.tmp_save
+2025-10-19 01:10:18,562 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_inside_while.tmp
+2025-10-19 01:10:18,566 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_fct.tmp_save
+2025-10-19 01:10:18,638 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\bsp_common_demo_fct.tmp
+2025-10-19 01:10:18,646 [INFO] Middleware:1452 - No code input for Bsp Dependency
+2025-10-19 01:10:18,705 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Src\stm32g4xx_it.c_save
+2025-10-19 01:10:18,997 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Src\stm32g4xx_it.c
+2025-10-19 01:10:19,006 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Inc\stm32g4xx_it.h_save
+2025-10-19 01:10:19,145 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Inc\stm32g4xx_it.h
+2025-10-19 01:10:19,188 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Src\stm32g4xx_hal_msp.c_save
+2025-10-19 01:10:19,467 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Src\stm32g4xx_hal_msp.c
+2025-10-19 01:10:19,478 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\MXTmpFiles\system.tmp_save
+2025-10-19 01:10:19,546 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\MXTmpFiles\system.tmp
+2025-10-19 01:10:19,598 [INFO] CodeEngine:319 - oldGeneratedFile, E:\TFU\stm\test\Core\Inc\stm32g4xx_hal_conf.h_save
+2025-10-19 01:10:19,722 [INFO] CodeEngine:343 - Generated code: E:\TFU\stm\test\Core\Inc\stm32g4xx_hal_conf.h
+2025-10-19 01:10:19,777 [WARN] IPConfigManager:3174 - Warning: the RefConfig RCC_CommonPeriphClockConfig is not available in your config.xml file
+2025-10-19 01:10:19,785 [INFO] ApiDbMcu:508 - Load IP Config File for FMAC
+2025-10-19 01:10:19,805 [WARN] IPConfigManager:3747 - IP not found : TIM
+2025-10-19 01:10:19,807 [WARN] CodeGenerator:4198 - IP not found : null
+2025-10-19 01:10:19,843 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Inc\main.h_save
+2025-10-19 01:10:19,951 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Inc\main.h
+2025-10-19 01:10:19,975 [INFO] CodeEngine:263 - oldGeneratedFile, E:\TFU\stm\test\Core\Src\main.c_save
+2025-10-19 01:10:20,165 [INFO] CodeEngine:287 - Generated code: E:\TFU\stm\test\Core\Src\main.c
+2025-10-19 01:10:21,113 [INFO] ProjectBuilder:3324 - Time for Copy HAL[1] : 630mS.
+2025-10-19 01:10:21,113 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_GCC' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:10:21,114 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:10:21,114 [WARN] ThirdPartyIpManager:480 - Condition 'CM3_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:10:21,114 [WARN] ThirdPartyIpManager:480 - Condition 'CM4_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:10:21,114 [WARN] ThirdPartyIpManager:480 - Condition 'CM4_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:10:21,114 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_GCC' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:10:21,114 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_IAR' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:10:21,117 [WARN] ThirdPartyIpManager:480 - Condition 'CM33_Keil' not fulfilled in pack 'STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0'
+2025-10-19 01:10:21,163 [INFO] ProjectBuilder:9132 - Time for Copy ThirdParty[1] : 35mS.
+2025-10-19 01:10:21,171 [INFO] ProjectBuilder:4912 - Project Generator version: 4.6.0-B36
+2025-10-19 01:10:21,309 [INFO] ConfigFileManager:1590 - The Die is : DIE469
+2025-10-19 01:10:24,858 [INFO] ProjectBuilder:5191 - Time for Generating toolchain IDE Files: 3687mS.
+2025-10-19 01:10:24,859 [INFO] ProjectBuilder:3181 - Time for Copy CMSIS : 1mS.
+2025-10-19 01:10:24,863 [INFO] ProjectBuilder:3181 - Time for Copy CMSIS : 0mS.
+2025-10-19 01:22:10,428 [INFO] WebAppUi:294 - Path where cad_preferences.json is located C:\Users\danie/.stm32cubeide/
+2025-10-19 01:22:10,428 [INFO] WebAppUi:295 - Updating consent from JSON file
+2025-10-19 01:22:11,511 [INFO] WebApp:403 - JxBrowser engine has been closed 
+2025-10-19 01:22:11,512 [INFO] WebAppUi:493 - JxBrowser engine has been closed 
+2025-10-19 01:22:11,512 [INFO] WebAppUi:530 - Close the Jxbrowser engine manually
